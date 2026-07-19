@@ -1,0 +1,41 @@
+/* Подключаем шрифт Inter из Google Fonts */
+@import url("https://googleapis.com");
+
+/* Сбрасываем стандартные отступы у всех элементов */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Science + Gothic;
+}
+
+/* Настройки для всей страницы */
+html {
+  scroll-behavior: smooth; /* Включает плавный скролл по якорным ссылкам! */
+}
+
+body {
+  background-color: #1e1e1e; /* Наш фирменный черный фон */
+  color: #ffffff; /* Весь текст по умолчанию белый */
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden; /* Прячем горизонтальный скролл, если что-то вылезет */
+  font-family: "Science Gothic", sans-serif !important;
+}
+
+.menu-link {
+  color: white;
+  text-decoration: none;
+}
+
+.menu {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  font-size: 20px;
+}
+
+.site-header {
+  background-color: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(20px);
+}
